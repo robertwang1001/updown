@@ -11,7 +11,7 @@
     "npm:@types/node@*": "22.12.0",
     "npm:@types/prompts@^2.4.9": "2.4.9",
     "npm:iso-timestamp@^1.2.0": "1.2.0",
-    "npm:lint-staged@^17.6.3": "17.6.3",
+    "npm:lint-staged@^17.7.0": "17.7.0",
     "npm:prompts@^2.4.2": "2.4.2",
     "npm:simple-git-hooks@^2.14.0": "2.14.0",
     "npm:strip-ansi@^7.2.0": "7.2.0",
@@ -625,8 +625,8 @@
     "lines-and-columns@1.2.4": {
       "integrity": "sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg=="
     },
-    "lint-staged@17.6.3": {
-      "integrity": "sha512-MuBskhLFmGK37UlEVMRS5GrMEE3lDZsnCuI9jF0zlxJ+sTSeNiTKaPcx3ewVmAHYXQmrQZapeVuC1RMpDARWsQ==",
+    "lint-staged@17.7.0": {
+      "integrity": "sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==",
       "dependencies": [
         "picomatch@4.0.7",
         "string-argv",
@@ -948,7 +948,7 @@
         "npm:@types/fs-extra@^11.0.4",
         "npm:@types/prompts@^2.4.9",
         "npm:iso-timestamp@^1.2.0",
-        "npm:lint-staged@^17.6.3",
+        "npm:lint-staged@^17.7.0",
         "npm:prompts@^2.4.2",
         "npm:simple-git-hooks@^2.14.0",
         "npm:strip-ansi@^7.2.0",
